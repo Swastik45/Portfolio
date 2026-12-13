@@ -15,7 +15,13 @@ function SwastikModel({ autoRotate }) {
       child.castShadow = true
       child.receiveShadow = true
       if (child.material) {
-        child.material.envMapIntensity = 0.75
+        child.material.color = new THREE.Color('#ffffff')
+        child.material.emissive = new THREE.Color('#4a413a')
+        child.material.emissiveIntensity = 0.12
+        child.material.envMapIntensity = 1.35
+        child.material.roughness = Math.min(child.material.roughness || 1, 0.82)
+        child.material.metalness = 0
+        child.material.toneMapped = true
         child.material.needsUpdate = true
       }
     })
@@ -27,7 +33,7 @@ function SwastikModel({ autoRotate }) {
 
     const maxSize = Math.max(size.x, size.y, size.z)
     if (maxSize > 0) {
-      const scale = 3.15 / maxSize
+      const scale = 3.85 / maxSize
       model.scale.setScalar(scale)
     }
 
@@ -46,7 +52,7 @@ function SwastikModel({ autoRotate }) {
   })
 
   return (
-    <group ref={group} position={[0, -0.05, 0]}>
+    <group ref={group} position={[0, -0.12, 0]}>
       <Center>
         <primitive object={model} />
       </Center>
@@ -69,17 +75,22 @@ export default function InteractiveModel({ className = '' }) {
       <Canvas
         dpr={[1, 1.75]}
         gl={{ antialias: true, alpha: true }}
-        camera={{ position: [0, 0.15, 4.8], fov: 32 }}
+        camera={{ position: [0, 0.12, 4.05], fov: 30 }}
         style={{ width: '100%', height: '100%', cursor: 'grab' }}
         onCreated={({ gl }) => {
           gl.toneMapping = THREE.ACESFilmicToneMapping
-          gl.toneMappingExposure = 1.05
+          gl.toneMappingExposure = 1.28
         }}
       >
-        <ambientLight intensity={1.15} />
+        <hemisphereLight
+          color="#fff4df"
+          groundColor="#394866"
+          intensity={2.1}
+        />
+        <ambientLight intensity={1.8} />
         <directionalLight
           position={[3, 5, 4]}
-          intensity={2.4}
+          intensity={3.8}
           color="#fff1df"
           castShadow
         />
