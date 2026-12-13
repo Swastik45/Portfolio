@@ -246,7 +246,7 @@ export default function Launchpad({
         <footer className="flex shrink-0 items-center justify-between gap-3 border-t border-white/10 bg-white/[0.035] px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-2.5">
             <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/15 bg-[#272b35]">
-              <img src="/swastik-cutout.png" alt="" className="h-full w-full object-cover object-top" />
+              <span className="text-[10px] font-semibold tracking-tight text-[#e5ae73]">SP</span>
             </span>
             <span className="min-w-0 truncate">
               <span className="block truncate text-xs font-medium text-white/85">Swastik Paudel</span>

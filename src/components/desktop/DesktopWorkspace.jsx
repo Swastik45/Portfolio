@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { MapPin } from 'lucide-react'
+import InteractiveModel from './InteractiveModel'
 
 const THEME_ADAPTATIONS = {
   kathmandu: {
@@ -79,24 +80,15 @@ export default function DesktopWorkspace({ wallpaper = 'kathmandu' }) {
         style={{ background: theme.backlightColor }}
       />
 
-      {/* 3. SWASTIK'S PHOTO — CLEAN, BORDERLESS HIGH-RES ROYAL PORTRAIT */}
+      {/* 3. INTERACTIVE 3D SWASTIK MODEL */}
       <div
-        className="absolute bottom-0 right-[-3%] sm:right-[1%] z-0 h-[68%] sm:h-[88%] w-auto max-w-[85vw] sm:max-w-[48vw] transition-transform duration-300 ease-out pointer-events-none select-none flex items-end justify-end"
+        className="absolute bottom-0 right-[-3%] z-0 h-[68%] w-[85vw] select-none transition-transform duration-300 ease-out sm:right-[1%] sm:h-[88%] sm:w-[48vw]"
         style={{
           transform: `translate3d(${mouseOffset.x * -12}px, ${mouseOffset.y * -7}px, 0)`
         }}
       >
-        {/* Breathing Subject Wrapper */}
-        <div className="relative h-full w-auto flex items-end justify-end animate-[subject-breathe_7.5s_ease-in-out_infinite]">
-          {/* High-Res Defringed Portrait with Pure Depth Shadow (Zero Border / Outlines) */}
-          <img
-            src="/swastik-cutout.png"
-            alt="Swastik Paudel"
-            className="h-full w-auto object-contain object-bottom transition-all duration-1000 ease-out"
-            style={{
-              filter: `${theme.colorGrading} ${theme.depthShadow}`
-            }}
-          />
+        <div className="relative h-full w-full animate-[subject-breathe_7.5s_ease-in-out_infinite] pointer-events-auto">
+          <InteractiveModel className="h-full w-full" />
 
           {/* Soft Ground Horizon Mist Blend */}
           <div className="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-black/35 via-transparent to-transparent pointer-events-none" />
