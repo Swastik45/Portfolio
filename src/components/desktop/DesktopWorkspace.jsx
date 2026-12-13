@@ -88,13 +88,10 @@ export default function DesktopWorkspace({ wallpaper = 'kathmandu' }) {
         }}
       >
         <div className="relative h-full w-full animate-[subject-breathe_7.5s_ease-in-out_infinite] pointer-events-auto">
-          <InteractiveModel className="h-full w-full" />
+          <InteractiveModel className="relative z-10 h-full w-full" />
 
-          {/* Soft Ground Horizon Mist Blend */}
-          <div className="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-black/35 via-transparent to-transparent pointer-events-none" />
-
-          {/* FOREGROUND ENVIRONMENTAL PARTICLES (Layered IN FRONT OF Swastik) */}
-          <div className="absolute inset-0 pointer-events-none overflow-hidden z-10">
+          {/* Background particles stay behind the model surface. */}
+          <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
             {theme.particleType === 'dust' && (
               <>
                 {[
