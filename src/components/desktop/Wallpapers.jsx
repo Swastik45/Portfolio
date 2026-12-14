@@ -56,7 +56,7 @@ export default function WallpaperBackground({ wallpaperId = 'kathmandu' }) {
   if (wallpaperId === 'kathmandu') {
     return (
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden bg-[#181a28]">
-        <svg className="absolute inset-0 h-full w-full" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <svg className="absolute inset-0 h-full w-full" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
           <defs>
             <linearGradient id="kathmandu-sky" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#0d1527" />
@@ -124,7 +124,7 @@ export default function WallpaperBackground({ wallpaperId = 'kathmandu' }) {
           </g>
 
           {/* MOVING GOLDEN CELESTIAL BODY (Sun/Moon with Living Halo) */}
-          <g className="animate-[moon-drift_18s_ease-in-out_infinite_alternate]">
+          <g className="kathmandu-celestial animate-[moon-drift_18s_ease-in-out_infinite_alternate]">
             {/* Outer Breathing Corona */}
             <circle
               cx="1380"

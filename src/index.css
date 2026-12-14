@@ -411,3 +411,20 @@
   }
 }
 
+@media (max-width: 639px) {
+  .kathmandu-celestial {
+    translate: 120px 0;
+  }
+}
+
+@media (max-width: 639px) and (max-height: 520px) {
+  .recruiter-hero {
+    top: 7% !important;
+  }
+
+  .recruiter-summary,
+  .three-backdrop {
+    display: none;
+  }
+}
+
