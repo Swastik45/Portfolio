@@ -107,13 +107,6 @@ const DESKTOP_FILES = [
     extension: 'TXT'
   },
   {
-    id: 'projects',
-    label: 'Projects',
-    appId: 'projects',
-    kind: 'Folder',
-    iconType: 'folder'
-  },
-  {
     id: 'experience',
     label: 'prepNep case study',
     appId: 'experience',
