@@ -400,15 +400,6 @@
   }
 }
 
-@keyframes subject-breathe {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(0, -6px, 0) scale(1.006);
-  }
-}
-
 @keyframes dust-float {
   0%, 100% {
     transform: translate3d(0, 0, 0);
