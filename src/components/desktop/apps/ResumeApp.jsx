@@ -12,13 +12,13 @@ Phone: +977 976-7929476
 GitHub: github.com/Swastik45
 
 PROFESSIONAL SUMMARY
-Software engineer building full-stack products and production platforms, with experience in exam systems, real-time synchronization, database performance, and authentication. Currently developing prepNep at Madargaach Holdings.
+Software engineer building full-stack products and production platforms, with experience in exam systems, real-time synchronization, database performance, and authentication. Completed a six-month software engineering internship at Madargaach Holdings on prepNep.
 
 PROFESSIONAL EXPERIENCE
-Software Engineer | Madargaach Holdings — prepNep | 2024–Present | Nepal
-- Build and maintain an online entrance-preparation platform serving students across Nepal.
-- Engineered test-session synchronization under 50 ms with offline recovery; optimized PostgreSQL and Redis for automated evaluation.
-- Delivered mock tests, analytics, revision tools, authentication, payments, and administration; maintained 99.9% availability during peak examination periods.
+Software Engineering Intern | Madargaach Holdings — prepNep | Jun 2026–Dec 2026 (6 months) | Nepal
+- Contributed to an entrance-preparation platform supporting multiple engineering and medical exam tracks.
+- Developed exam workflows, timed test state, offline recovery behavior, analytics, and student revision tools.
+- Worked with PostgreSQL, Redis, and mobile build tooling to improve data access and cross-platform delivery.
 Technologies: Next.js, React, TypeScript, PostgreSQL, Redis, Docker
 
 SELECTED PROJECTS
@@ -225,22 +225,22 @@ export default function ResumeApp() {
 
             <section className="resume-section">
               <h2>Professional Summary</h2>
-              <p>Software engineer building full-stack products and production platforms, with experience in exam systems, real-time synchronization, database performance, and authentication. Currently developing prepNep at Madargaach Holdings.</p>
+              <p>Software engineer building full-stack products and production platforms, with experience in exam systems, real-time synchronization, database performance, and authentication. Completed a six-month software engineering internship at Madargaach Holdings on prepNep.</p>
             </section>
 
             <section data-resume-section="1" className="resume-section">
               <h2>Professional Experience</h2>
               <div className="resume-role-heading">
                 <div>
-                  <h3>Software Engineer</h3>
+                  <h3>Software Engineering Intern</h3>
                   <p>Madargaach Holdings <span className="resume-separator">|</span> prepNep</p>
                 </div>
-                <p>2024–Present <span className="resume-separator">|</span> Nepal</p>
+                <p>Jun 2026–Dec 2026 <span className="resume-separator">|</span> Nepal</p>
               </div>
               <ul>
-                <li>Build and maintain an online entrance-preparation platform serving students across Nepal.</li>
-                <li>Engineered test-session synchronization under 50 ms with offline recovery; optimized PostgreSQL and Redis for automated evaluation.</li>
-                <li>Delivered mock tests, analytics, revision tools, authentication, payments, and administration; maintained 99.9% availability during peak examination periods.</li>
+                <li>Contributed to an entrance-preparation platform supporting multiple engineering and medical exam tracks.</li>
+                <li>Developed exam workflows, timed test state, offline recovery behavior, analytics, and student revision tools.</li>
+                <li>Worked with PostgreSQL, Redis, and mobile build tooling to improve data access and cross-platform delivery.</li>
               </ul>
               <p className="resume-skills-line"><strong>Technologies:</strong> Next.js, React, TypeScript, PostgreSQL, Redis, Docker</p>
             </section>

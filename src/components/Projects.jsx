@@ -6,7 +6,7 @@ const projects = [
     title: 'prepNep',
     domain: 'prepnep.com',
     category: 'EdTech Platform',
-    role: 'Lead Full-Stack Developer',
+    role: 'Software Engineering Intern',
     description: 'An interactive entrance preparation platform serving thousands of engineering and medical students in Nepal. Features timed mock tests, personalized analytics, revision tools, and Android mobile releases.',
     details: 'Architected end-to-end full stack architecture for multi-track entrance prep (IOE, MECEE-BL, MECEE-PG, NMCLE). Engineered mock test evaluation engines, Redis caching layers to reduce database load, and Capacitor Android builds.',
     link: 'https://prepnep.com',

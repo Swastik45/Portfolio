@@ -1,7 +1,19 @@
 import React, { useState } from 'react'
 import { ExternalLink, Shield, Zap, Server, Database, FileText, Printer, ZoomIn, ZoomOut, ChevronLeft, ChevronRight } from 'lucide-react'
 
-const PAGES = ['Overview', 'Architecture', 'Technology']
+const PAGES = ['Overview', 'Architecture', 'Engineering']
+
+const stack = [
+  'Next.js',
+  'React',
+  'TypeScript',
+  'PostgreSQL',
+  'Prisma',
+  'Redis',
+  'Capacitor',
+  'Supabase',
+  'Tailwind CSS',
+]
 
 export default function ExperienceApp() {
   const [page, setPage] = useState(0)
@@ -49,22 +61,40 @@ export default function ExperienceApp() {
                     <span className="font-mono text-xs text-[#9aa9b8]">Madargaach Holdings</span>
                   </div>
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h1 className="text-2xl font-bold tracking-tight text-[#f0f4f8] sm:text-3xl">prepNep — Enterprise Exam &amp; Test Engine</h1>
+                    <h1 className="text-2xl font-bold tracking-tight text-[#f0f4f8] sm:text-3xl">prepNep — Student Examination Platform</h1>
                     <a href="https://prepnep.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-lg bg-[#2878d0] px-3 py-1.5 text-xs font-semibold text-white shadow transition-colors hover:bg-[#1f67b8]">
                       Visit prepnep.com <ExternalLink className="h-3.5 w-3.5" />
                     </a>
                   </div>
-                  <p className="font-mono text-xs text-[#a9b6c5]">Software Engineer · Architecture, State Engine &amp; Full-Stack Infrastructure</p>
+                  <p className="font-mono text-xs text-[#a9b6c5]">Software Engineering Intern · Jun 2026–Dec 2026 · 6 months · Nepal</p>
                 </header>
 
                 <div className="overflow-hidden rounded-xl border border-[#354250] bg-[#141c24]">
                   <div className="flex h-8 items-center justify-between border-b border-[#354250] bg-[#202b35] px-3 text-xs text-[#b7c4d1]">
-                    <span className="font-medium">Production preview</span>
+                    <span className="font-medium">Production platform</span>
                     <span className="font-mono text-[10px]">prepnep.com</span>
                   </div>
                   <img src="./project-previews/prepnep.png" alt="prepNep production preview" className="max-h-[380px] w-full object-cover object-top" />
                 </div>
-                <p className="text-sm leading-relaxed text-[#c1ccd8]">A reliable digital examination platform designed to keep student work safe and the test experience responsive, even when network conditions fluctuate.</p>
+
+                <p className="text-sm leading-relaxed text-[#c1ccd8]">
+                  prepNep is a multi-track examination preparation ecosystem for engineering, medical, management, and licensing candidates in Nepal. The platform combines structured study material, computer-based testing, progress analytics, and Android delivery in one connected student experience.
+                </p>
+
+                <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
+                  <div className="rounded-xl border border-[#354250] bg-[#202b35] p-4">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#72b7ff]">Platform scope</p>
+                    <p className="mt-2 text-sm text-[#dbe5ef]">Web and native Android experience</p>
+                  </div>
+                  <div className="rounded-xl border border-[#354250] bg-[#202b35] p-4">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#72b7ff]">Product focus</p>
+                    <p className="mt-2 text-sm text-[#dbe5ef]">Exams, study, analytics, and revision</p>
+                  </div>
+                  <div className="rounded-xl border border-[#354250] bg-[#202b35] p-4">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-[#72b7ff]">Internship role</p>
+                    <p className="mt-2 text-sm text-[#dbe5ef]">Full-stack software engineering intern</p>
+                  </div>
+                </div>
               </div>
             )}
 
@@ -72,32 +102,40 @@ export default function ExperienceApp() {
               <div className="space-y-5">
                 <header className="border-b border-[#354250] pb-4">
                   <p className="font-mono text-xs uppercase tracking-wider text-[#72b7ff]">Engineering notes · 02</p>
-                  <h2 className="mt-2 text-2xl font-bold text-[#f0f4f8]">Architecture &amp; delivery</h2>
+                  <h2 className="mt-2 text-2xl font-bold text-[#f0f4f8]">Architecture and user flows</h2>
                 </header>
+
                 <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
                   <div className="space-y-2 rounded-xl border border-[#354250] bg-[#202b35] p-4">
                     <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#17324d] text-[#72b7ff]"><Zap className="h-4 w-4" /></div>
-                    <h3 className="text-sm font-bold text-[#e8edf3]">Resilient state sync</h3>
-                    <p className="text-xs leading-relaxed text-[#b7c4d1]">Client-server synchronization captures test answers in real time and protects progress during intermittent network fluctuations.</p>
+                    <h3 className="text-sm font-bold text-[#e8edf3]">Assessment experience</h3>
+                    <p className="text-xs leading-relaxed text-[#b7c4d1]">Timed tests, continuous and single-question modes, submission feedback, and per-question attempt analysis support focused exam practice.</p>
                   </div>
                   <div className="space-y-2 rounded-xl border border-[#354250] bg-[#202b35] p-4">
                     <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3b2b16] text-[#f0bd67]"><Server className="h-4 w-4" /></div>
-                    <h3 className="text-sm font-bold text-[#e8edf3]">Concurrency at scale</h3>
-                    <p className="text-xs leading-relaxed text-[#b7c4d1]">Infrastructure designed to support thousands of students taking simulated national entrance tests concurrently.</p>
+                    <h3 className="text-sm font-bold text-[#e8edf3]">Track isolation</h3>
+                    <p className="text-xs leading-relaxed text-[#b7c4d1]">Engineering, medical, postgraduate, licensing, and management tracks are separated across syllabus content, attempts, progress, and analytics.</p>
                   </div>
                   <div className="space-y-2 rounded-xl border border-[#354250] bg-[#202b35] p-4">
                     <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#1a3024] text-[#70c78b]"><Database className="h-4 w-4" /></div>
-                    <h3 className="text-sm font-bold text-[#e8edf3]">Data &amp; analytics</h3>
-                    <p className="text-xs leading-relaxed text-[#b7c4d1]">PostgreSQL indexing, Redis caching for question banks, and scoring pipelines support responsive student analytics.</p>
+                    <h3 className="text-sm font-bold text-[#e8edf3]">Resilient data flows</h3>
+                    <p className="text-xs leading-relaxed text-[#b7c4d1]">Caching and recovery-oriented submission behavior reduce disruption from reconnects, while indexed relational data supports dashboards and history.</p>
                   </div>
                 </div>
+
                 <div className="rounded-xl border border-[#294d6e] bg-[#172735] p-4">
-                  <h3 className="flex items-center gap-2 text-sm font-semibold text-[#d6e9fc]"><Shield className="h-4 w-4 text-[#58a8ff]" />Design priorities</h3>
+                  <h3 className="flex items-center gap-2 text-sm font-semibold text-[#d6e9fc]"><Shield className="h-4 w-4 text-[#58a8ff]" />Product principles</h3>
                   <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#b7c4d1]">
-                    <li>Keep student answer state durable and recoverable.</li>
-                    <li>Make the test-taking experience responsive under concurrent load.</li>
-                    <li>Build scoring and reporting into the platform workflow.</li>
+                    <li>Keep a student's active exam track isolated from unrelated curricula.</li>
+                    <li>Preserve submitted work and provide clear recovery when connectivity fails.</li>
+                    <li>Use server validation and verified result data for assessment reporting.</li>
+                    <li>Support both browser and Android clients from a coordinated product workflow.</li>
                   </ul>
+                </div>
+
+                <div className="rounded-xl border border-[#354250] p-4">
+                  <h3 className="text-sm font-semibold text-[#e8edf3]">Supporting learning systems</h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[#b7c4d1]">The platform also includes spaced review, formula practice, gamified progression, performance benchmarking, AI-assisted study retrieval, and PDF or note-reading experiences.</p>
                 </div>
               </div>
             )}
@@ -106,28 +144,55 @@ export default function ExperienceApp() {
               <div className="space-y-5">
                 <header className="border-b border-[#354250] pb-4">
                   <p className="font-mono text-xs uppercase tracking-wider text-[#72b7ff]">Engineering notes · 03</p>
-                  <h2 className="mt-2 text-2xl font-bold text-[#f0f4f8]">Production technology</h2>
-                  <p className="mt-2 text-sm text-[#a9b6c5]">A full-stack toolkit selected for a dependable exam and analytics workflow.</p>
+                  <h2 className="mt-2 text-2xl font-bold text-[#f0f4f8]">Technology and contributions</h2>
+                  <p className="mt-2 text-sm text-[#a9b6c5]">A production stack spanning web interfaces, backend services, relational data, caching, and native Android delivery.</p>
                 </header>
+
                 <div className="rounded-xl border border-[#354250] bg-[#202b35] p-4">
                   <h3 className="text-sm font-semibold text-[#e8edf3]">Technology stack</h3>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    {['Next.js', 'React 19', 'TypeScript', 'PostgreSQL', 'Redis', 'Docker', 'Tailwind CSS', 'WebSockets', 'RESTful APIs'].map((technology) => (
+                    {stack.map((technology) => (
                       <span key={technology} className="rounded-md border border-[#394b5d] bg-[#141c24] px-2.5 py-1.5 font-mono text-xs text-[#a7d3ff]">{technology}</span>
                     ))}
                   </div>
                 </div>
-                <div className="rounded-xl border border-[#354250] p-4">
-                  <h3 className="text-sm font-semibold text-[#e8edf3]">What I worked on</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#b7c4d1]">As a Software Engineering Intern, my work covered the exam state engine, real-time synchronization, and full-stack features for the live platform.</p>
+
+                <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+                  <div className="rounded-xl border border-[#354250] p-4">
+                    <h3 className="text-sm font-semibold text-[#e8edf3]">What I contributed</h3>
+                    <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#b7c4d1]">
+                      <li>Exam and practice interface implementation.</li>
+                      <li>Student progress, analytics, and revision features.</li>
+                      <li>Database-backed workflows and cache integrations.</li>
+                      <li>Authentication and protected platform flows.</li>
+                      <li>Responsive web work and Android build support.</li>
+                    </ul>
+                  </div>
+                  <div className="rounded-xl border border-[#354250] p-4">
+                    <h3 className="text-sm font-semibold text-[#e8edf3]">Engineering considerations</h3>
+                    <ul className="mt-3 space-y-2 text-xs leading-relaxed text-[#b7c4d1]">
+                      <li>Concurrent student sessions and peak traffic.</li>
+                      <li>Network interruptions during test submission.</li>
+                      <li>Cross-exam data isolation.</li>
+                      <li>Responsive study and test interactions.</li>
+                      <li>Consistent web and mobile experiences.</li>
+                    </ul>
+                  </div>
                 </div>
+
+                <div className="rounded-xl border border-[#294d6e] bg-[#172735] p-4">
+                  <p className="text-xs leading-relaxed text-[#b7c4d1]">
+                    This case study summarizes my internship work at a product and architecture level. Proprietary source code, internal credentials, private schemas, security parameters, and confidential company operations are intentionally excluded.
+                  </p>
+                </div>
+
                 <a href="https://prepnep.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-[#2878d0] px-4 py-2 text-xs font-semibold text-white hover:bg-[#1f67b8]">Open live platform <ExternalLink className="h-3.5 w-3.5" /></a>
               </div>
             )}
           </article>
         </div>
         <div className="flex h-7 shrink-0 items-center justify-between border-t border-[#303b48] bg-[#1a232d] px-3 text-[9px] text-[#91a0b1]">
-          <span>Document preview · No source PDF provided</span>
+          <span>Non-confidential portfolio summary</span>
           <span>{zoom}% · Page {page + 1} of {PAGES.length}</span>
         </div>
       </div>

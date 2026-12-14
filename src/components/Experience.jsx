@@ -2,11 +2,11 @@ import React from 'react'
 import { ArrowUpRight, ExternalLink, Globe } from 'lucide-react'
 
 const highlights = [
-  'Engineered interactive mock test interfaces with timer mechanics, evaluation logic, and score summaries.',
-  'Implemented caching layers with Redis and client-side optimization to support fast page transitions.',
-  'Configured cross-platform mobile application builds for Android utilizing Capacitor.',
-  'Built user progress tracking dashboards, practice streaks, and subject-level performance metrics.',
-  'Integrated secure user authentication, modern passkey capabilities, and protected route access.',
+  'Contributed to interactive exam interfaces with timed test flows, evaluation logic, and result summaries.',
+  'Worked across caching and data workflows to improve page transitions and platform responsiveness.',
+  'Supported cross-platform Android delivery through the mobile application build pipeline.',
+  'Built and refined student progress dashboards, revision tools, and exam-specific analytics.',
+  'Contributed to secure authentication flows and protected platform features.',
 ]
 
 const stack = [
@@ -45,7 +45,7 @@ export default function Experience() {
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-zinc-800/80 pb-5">
             <div>
               <h3 className="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">
-                Full Stack Developer
+                Software Engineering Intern
               </h3>
               <p className="text-sm sm:text-base text-zinc-400 mt-0.5">
                 Madargaach Holdings · <span className="text-zinc-200 font-medium">prepNep</span>
@@ -53,7 +53,7 @@ export default function Experience() {
             </div>
 
             <div className="flex items-center gap-3 text-xs font-mono text-zinc-500">
-              <span>2025 — Present</span>
+              <span>Jun 2026 — Dec 2026 · 6 months</span>
               <span>•</span>
               <span>Kathmandu, Nepal</span>
             </div>
