@@ -79,8 +79,8 @@ Tech: React, Vite, Chart.js | Dividend yield & cashflow projections`,
   'govaudit.md': `[GovAudit NP] — Civic public expenditure watchdog (gova-audit-np.vercel.app)
 Tech: React, Open Data API, Tailwind | Municipal budget transparency`,
 
-  'carboncredit.md': `[CarbonCredit] — Ecological offset tracking ledger (carbon-credit1.vercel.app)
-Tech: Next.js, React, CleanTech sync | Verified environmental offsets`,
+  'kittaverified.md': `[KittaVerified] — Document-verified Nepal land platform (kitta-verified.vercel.app)
+Tech: Next.js 14, Prisma, Supabase, Leaflet, Three.js | Lalpurja, citizenship, naksha & tax verification`,
 
   'lumino.md': `[Lumino] — Fluid interaction engineering showcase (lumino-five.vercel.app)
 Tech: React, Vite | Perfect 100/100 Lighthouse performance metrics`,
@@ -194,7 +194,7 @@ Type 'help' for commands, 'theme kathmandu' to reset the wallpaper, or 'open pro
         } else if (currentDir === 'projects' || arg === 'projects' || arg === 'projects/') {
           newItems.push({
             type: 'output',
-            text: `prepnep.md   shareaudit.md   govaudit.md   carboncredit.md   lumino.md   rustgame.md`
+            text: `prepnep.md   shareaudit.md   govaudit.md   kittaverified.md   lumino.md   rustgame.md`
           })
         } else {
           newItems.push({ type: 'error', text: `ls: cannot access '${arg}': No such file or directory` })
@@ -379,7 +379,7 @@ content-type: application/json; charset=utf-8
   "public_repos": 16,
   "recent_activity": [
     { "type": "PushEvent", "repo": "Swastik45/Portfolio", "status": "Live Production Deployed" },
-    { "type": "PushEvent", "repo": "Swastik45/CarbonCredit", "desc": "Ecological offset ledger" },
+    { "type": "PushEvent", "repo": "Swastik45/KittaVerified", "desc": "Verified Nepal land platform" },
     { "type": "PushEvent", "repo": "Swastik45/LibraryManagementSystem", "lang": "C (Terminal CRUD)" },
     { "type": "PushEvent", "repo": "Swastik45/Lumino", "desc": "AI visual discovery platform" }
   ],
@@ -494,7 +494,7 @@ Total Memory Used: 170MB / 16GB | Load Average: 0.12, 0.08, 0.02`
 prepnep       prepNep         Production    Next.js, TypeScript, Postgres, Redis
 shareaudit    ShareAudit      FinTech       React, Chart.js, Vite
 govaudit      GovAudit NP     CivicTech     React, Open Data API, Tailwind
-carboncredit  CarbonCredit    CleanTech     React, Next.js, Web3 Sync
+kittaverified KittaVerified   PropTech      Next.js 14, Prisma, Supabase, Leaflet
 lumino        Lumino          Frontend      React, Vite, 100 Lighthouse
 rustgame      2D Shooter      Systems       Rust, Bevy Engine, ECS
 
@@ -508,7 +508,7 @@ Type 'project <id>' for deeper specs, or 'open projects' to view live.`
         } else {
           newItems.push({
             type: 'error',
-            text: `project: '${arg}' not found. Available IDs: prepnep, shareaudit, govaudit, carboncredit, lumino, rustgame`
+            text: `project: '${arg}' not found. Available IDs: prepnep, shareaudit, govaudit, kittaverified, lumino, rustgame`
           })
         }
         break

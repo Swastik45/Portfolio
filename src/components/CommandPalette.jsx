@@ -59,7 +59,7 @@ export default function CommandPalette({ isOpen, onClose }) {
         { label: 'Visit prepNep (prepnep.com)', icon: Globe, action: () => window.open('https://prepnep.com', '_blank') },
         { label: 'Open ShareAudit (share-audit.vercel.app)', icon: ArrowUpRight, action: () => window.open('https://share-audit.vercel.app/', '_blank') },
         { label: 'Open GovAudit NP (gova-audit-np.vercel.app)', icon: ArrowUpRight, action: () => window.open('https://gova-audit-np.vercel.app/', '_blank') },
-        { label: 'Open CarbonCredit (carbon-credit1.vercel.app)', icon: ArrowUpRight, action: () => window.open('https://carbon-credit1.vercel.app/', '_blank') },
+        { label: 'Open KittaVerified (kitta-verified.vercel.app)', icon: ArrowUpRight, action: () => window.open('https://kitta-verified.vercel.app/', '_blank') },
         { label: 'Open Lumino (lumino-five.vercel.app)', icon: ArrowUpRight, action: () => window.open('https://lumino-five.vercel.app/', '_blank') },
         { label: 'Open 2D Shooting Game (Rust Engine)', icon: ArrowUpRight, action: () => window.open('https://github.com/Swastik45/2D-Shooting-Game', '_blank') },
       ],

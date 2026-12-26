@@ -55,13 +55,13 @@ const DEFAULT_TELEMETRY = {
   publicRepos: 16,
   recentEvents: [
     { type: 'PushEvent', repo: 'Swastik45/Portfolio', time: 'Recently' },
-    { type: 'PushEvent', repo: 'Swastik45/CarbonCredit', time: 'Active' },
+    { type: 'PushEvent', repo: 'Swastik45/KittaVerified', time: 'Active' },
     { type: 'PushEvent', repo: 'Swastik45/LibraryManagementSystem', time: 'Active' },
     { type: 'PushEvent', repo: 'Swastik45/Lumino', time: 'Active' }
   ],
   topRepos: [
     { name: 'Portfolio', lang: 'JavaScript / React', desc: 'macOS-inspired interactive portfolio with live apps' },
-    { name: 'CarbonCredit', lang: 'TypeScript', desc: 'Decentralized ecological carbon credit tracking registry' },
+    { name: 'KittaVerified', lang: 'TypeScript', desc: 'Document-verified land parcel listing & inquiry platform for Nepal' },
     { name: 'LibraryManagementSystem', lang: 'C', desc: 'Terminal database CRUD with book issue/return & fine algorithms' },
     { name: 'Lumino', lang: 'TypeScript', desc: 'AI-powered image discovery platform with 100 Lighthouse score' },
     { name: '2D-Shooting-Game', lang: 'Rust', desc: 'Deterministic arcade shooter engine with Bevy ECS' }
@@ -84,7 +84,7 @@ You are equipped with critical thinking, intellectual honesty, and deep contextu
 - GitHub: https://github.com/Swastik45 (${t.publicRepos} public repositories).
 - Social Links: LinkedIn (linkedin.com/in/swastik-paudel-591b61274/), Twitter/X (@SwastikPaudel45), WhatsApp (+977 976-7929476), Email (psamarpaudel@gmail.com).
 - Skills: TypeScript, React 19, Next.js, Rust (Bevy engine ECS), PostgreSQL, Redis, Docker, C, Python.
-- Projects: prepNep, ShareAudit (fintech), GovAudit NP (civic data), CarbonCredit, Lumino, 2D arcade shooter in Rust.
+- Projects: prepNep, ShareAudit (fintech), GovAudit NP (civic data), KittaVerified (Nepal land verification), Lumino, 2D arcade shooter in Rust.
 - Interests: Classic English rock & pop (Queen, Coldplay, Oasis, Elton John, Eagles, Radiohead).
 
 [CRITICAL THINKING & CANDIDATE EVALUATION DIRECTIVES]
@@ -127,7 +127,7 @@ function inferActionLinks(text, query) {
     links.push({ label: 'prepNep Case Study', appId: 'experience' })
     links.push({ label: 'Visit prepnep.com', href: 'https://prepnep.com' })
   }
-  if (combined.includes('project') || combined.includes('shareaudit') || combined.includes('govaudit') || combined.includes('carboncredit') || combined.includes('lumino') || combined.includes('rust')) {
+  if (combined.includes('project') || combined.includes('shareaudit') || combined.includes('govaudit') || combined.includes('kitta') || combined.includes('carboncredit') || combined.includes('lumino') || combined.includes('rust')) {
     links.push({ label: 'Explore Projects', appId: 'projects' })
   }
   if (combined.includes('resume') || combined.includes('cv') || combined.includes('education') || combined.includes('degree') || combined.includes('study')) {
@@ -291,11 +291,11 @@ function synthesizeDirectRagResponse(query, telemetry) {
       ]
     }
   }
-  if (q.includes('carbon') || q.includes('credit')) {
+  if (q.includes('kitta') || q.includes('land') || q.includes('carbon') || q.includes('credit')) {
     return {
-      text: `**CarbonCredit** ([carbon-credit1.vercel.app](https://carbon-credit1.vercel.app)) is a decentralized ecological carbon offset ledger featuring transparent verification algorithms and interactive environmental auditing.`,
+      text: `**KittaVerified** ([kitta-verified.vercel.app](https://kitta-verified.vercel.app)) is a document-verified land parcel platform for Nepal with Lalpurja, citizenship, naksha, and tax receipt checks, SHA-256 duplicate guards, Leaflet boundary drawing, and an on-demand 3D Kathmandu Valley demo.`,
       links: [
-        { label: 'Explore CarbonCredit', appId: 'projects' },
+        { label: 'Explore KittaVerified', appId: 'projects' },
         { label: 'Open GitHub', href: SOCIAL_LINKS.github }
       ]
     }
@@ -313,7 +313,7 @@ function synthesizeDirectRagResponse(query, telemetry) {
   // 11. Projects Overview
   if (q.includes('project') || q.includes('built') || q.includes('showcase') || q.includes('apps') || q.includes('portfolio')) {
     return {
-      text: `Swastik's flagship projects include:\n\n1. **prepNep** — High-concurrency educational exam engine ([prepnep.com](https://prepnep.com))\n2. **ShareAudit** — Financial portfolio and dividend analytics ([share-audit.vercel.app](https://share-audit.vercel.app))\n3. **GovAudit NP** — Civic municipal expenditure transparency watchdog ([gova-audit-np.vercel.app](https://gova-audit-np.vercel.app))\n4. **CarbonCredit** — Ecological carbon offset ledger ([carbon-credit1.vercel.app](https://carbon-credit1.vercel.app))\n5. **Lumino** — Fluid image discovery UI with 100 Lighthouse score ([lumino-five.vercel.app](https://lumino-five.vercel.app))\n6. **2D Shooting Game** — Deterministic arcade engine in Rust with Bevy ECS locked at 120 FPS.`,
+      text: `Swastik's flagship projects include:\n\n1. **prepNep** — High-concurrency educational exam engine ([prepnep.com](https://prepnep.com))\n2. **ShareAudit** — Financial portfolio and dividend analytics ([share-audit.vercel.app](https://share-audit.vercel.app))\n3. **GovAudit NP** — Civic municipal expenditure transparency watchdog ([gova-audit-np.vercel.app](https://gova-audit-np.vercel.app))\n4. **KittaVerified** — Document-verified Nepal land platform ([kitta-verified.vercel.app](https://kitta-verified.vercel.app))\n5. **Lumino** — Fluid image discovery UI with 100 Lighthouse score ([lumino-five.vercel.app](https://lumino-five.vercel.app))\n6. **2D Shooting Game** — Deterministic arcade engine in Rust with Bevy ECS locked at 120 FPS.`,
       links: [
         { label: 'Explore Projects', appId: 'projects' },
         { label: 'Open GitHub', href: SOCIAL_LINKS.github }

@@ -39,17 +39,17 @@ export const PROJECTS_DATA = [
     metrics: ['Visual municipal budget breakdown', 'Procurement discrepancy alerts', 'Fast client-side tabular search']
   },
   {
-    id: 'carboncredit',
-    title: 'CarbonCredit',
+    id: 'kittaverified',
+    title: 'KittaVerified',
     category: 'Web',
-    badge: 'CleanTech',
-    headline: 'Transparent ecological credit registry & carbon emissions offset ledger',
-    description: 'Decentralized ecological project monitoring interface enabling corporate carbon accounting, verified emission reduction tracking, and transparent certificate retirement.',
-    tech: ['React', 'Next.js', 'Tailwind CSS', 'Web3 / Ledger Sync'],
+    badge: 'PropTech',
+    headline: 'Document-verified land parcel registry & inquiry platform for Nepal',
+    description: 'Verifies Lalpurja, citizenship ID, cadastral naksha, and tax receipts inside private Supabase buckets with SHA-256 duplicate checks, Leaflet boundary drawing, and an on-demand 3D Kathmandu Valley demo.',
+    tech: ['Next.js 14', 'TypeScript', 'Prisma', 'Supabase', 'Leaflet', 'Three.js'],
     previewImg: './project-previews/carboncredit.png',
-    liveUrl: 'https://carbon-credit1.vercel.app',
-    githubUrl: 'https://github.com/Swastik45',
-    metrics: ['Real-time emission certificate ledger', 'Audit-ready compliance export', 'Zero-knowledge credit retirement verification']
+    liveUrl: 'https://kitta-verified.vercel.app',
+    githubUrl: 'https://github.com/Swastik45/KittaVerified',
+    metrics: ['4-document verification pipeline', 'SHA-256 duplicate & overlap guards', '118 automated + 16 live smoke checks']
   },
   {
     id: 'lumino',

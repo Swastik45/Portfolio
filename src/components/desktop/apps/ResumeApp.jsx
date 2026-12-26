@@ -24,7 +24,7 @@ Technologies: Next.js, React, TypeScript, PostgreSQL, Redis, Docker
 SELECTED PROJECTS
 ShareAudit — Financial portfolio analytics dashboard | React, TypeScript, Chart.js | share-audit.vercel.app
 GovAudit NP — Municipal budget and public expenditure tracking | React, TypeScript | gova-audit-np.vercel.app
-CarbonCredit — Carbon-credit registry and certificate tracking | Next.js, React, Web3 | carbon-credit1.vercel.app
+KittaVerified — Document-verified land parcels for Nepal | Next.js 14, Prisma, Supabase, Leaflet | kitta-verified.vercel.app
 2D Arcade Game — Deterministic shooter built with Rust and Bevy ECS | github.com/Swastik45/2D-Shooting-Game
 
 TECHNICAL SKILLS
@@ -258,9 +258,9 @@ export default function ResumeApp() {
                 <p><strong>React, TypeScript, Open Government Data</strong> <span className="resume-separator">|</span> <a href="https://gova-audit-np.vercel.app/">gova-audit-np.vercel.app</a></p>
               </div>
               <div className="resume-project resume-project-compact">
-                <h3>CarbonCredit <span className="resume-separator">|</span> Climate Technology</h3>
-                <p>Carbon-credit registry for emissions accounting and certificate tracking.</p>
-                <p><strong>Next.js, React, Web3</strong> <span className="resume-separator">|</span> <a href="https://carbon-credit1.vercel.app/">carbon-credit1.vercel.app</a></p>
+                <h3>KittaVerified <span className="resume-separator">|</span> PropTech · Nepal</h3>
+                <p>Document-verified land parcel listing and inquiry platform for Nepal (Lalpurja, citizenship, naksha, tax receipt checks, SHA-256 duplicate guard, and Leaflet boundary drawing).</p>
+                <p><strong>Next.js 14, Prisma, Supabase, Leaflet, Three.js</strong> <span className="resume-separator">|</span> <a href="https://kitta-verified.vercel.app/">kitta-verified.vercel.app</a></p>
               </div>
               <div className="resume-project resume-project-compact">
                 <h3>2D Arcade Game <span className="resume-separator">|</span> Systems Programming</h3>

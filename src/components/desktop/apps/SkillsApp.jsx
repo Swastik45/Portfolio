@@ -20,7 +20,7 @@ const SKILLS_CATEGORIES = [
     icon: Layers,
     skills: [
       { name: 'React 19', level: 'Expert', desc: 'Server components, concurrent hooks, state management', usedIn: 'prepNep, Lumino, ShareAudit' },
-      { name: 'Next.js', level: 'Expert', desc: 'App router, SSR/SSG, edge rendering, API routes', usedIn: 'prepNep, CarbonCredit' },
+      { name: 'Next.js', level: 'Expert', desc: 'App router, SSR/SSG, edge rendering, API routes', usedIn: 'prepNep, KittaVerified' },
       { name: 'Tailwind CSS', level: 'Expert', desc: 'Design systems, responsive desktop UI, micro-interactions', usedIn: 'All Web Projects' },
       { name: 'Redux Toolkit', level: 'Advanced', desc: 'Predictable state stores, normalized entity adapters', usedIn: 'prepNep Exam State' },
       { name: 'WebSockets', level: 'Advanced', desc: 'Bidirectional low-latency real-time client sync', usedIn: 'prepNep Test Sessions' }

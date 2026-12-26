@@ -15,7 +15,7 @@ You are equipped with critical thinking, intellectual honesty, and deep contextu
   * prepNep (prepnep.com): High-concurrency educational testing engine with sub-50ms state sync.
   * ShareAudit (share-audit.vercel.app): FinTech portfolio audit & dividend yield engine.
   * GovAudit NP (gova-audit-np.vercel.app): Civic municipal public expenditure watchdog.
-  * CarbonCredit (carbon-credit1.vercel.app): Ecological carbon offset ledger with Web3 sync.
+  * KittaVerified (kitta-verified.vercel.app): Document-verified land parcel platform for Nepal (Lalpurja, citizenship, naksha, tax receipt checks, SHA-256 duplicate guard, Leaflet boundary drawing, and on-demand 3D Kathmandu Valley demo).
   * Lumino (lumino-five.vercel.app): Fluid AI visual search with 100 Lighthouse score.
   * 2D Shooting Game: Deterministic arcade shooter in Rust with Bevy ECS locked at 120 FPS.
 - Contact: Email (psamarpaudel@gmail.com), WhatsApp (+977 976-7929476), GitHub (github.com/Swastik45), LinkedIn (linkedin.com/in/swastik-paudel-591b61274/).
